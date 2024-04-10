@@ -1,4 +1,3 @@
-● Crear un diagrama que ilustre la arquitectura del proyecto, mostrando las Cloud
-Functions principales y cómo se comunican entre sí.
-● Incluir etiquetas y descripciones claras que identifiquen cada componente y su
-función dentro de la arquitectura.
+En este diagrama se puede ver la arquitectura del proyecto por medio de sus componentes, se pueden observar los cloud functions que tenemos habilitados junto a su comunicación. En el front end cloud function corresponde a la interfaz del usuario realizada con html/CSS/JS realiza las solicitudes a los cloud functions de recomendación de comidas, reservas y retroalimentación. Estas cloud functions mencionadas pertenecen al backend, se comunican las dos primeras con su base de datos JSON y la ultima se comunica con el servicio de Natural Language.
+
+![Componentes](https://github.com/garza3390/Proyecto2SOA/assets/26424509/2f880af2-b384-45d0-9ce1-6f047333da60)
