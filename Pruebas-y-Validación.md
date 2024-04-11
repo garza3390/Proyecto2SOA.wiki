@@ -1,4 +1,7 @@
-● Describir las pruebas realizadas durante el desarrollo y la validación de la
-arquitectura, incluyendo pruebas unitarias, de integración y de carga.
-● Presentar los resultados de las pruebas y discutir cualquier problema identificado
-y cómo se resolvieron.
+
+
+En la herramienta de Function cloud permite hacer pruebas, al realizar las pruebas desde alli, los resultados fueron:
+
+Para el sistema de recomendación de horas:
+![PruebaHour](https://github.com/garza3390/Proyecto2SOA/assets/26424509/55916f55-4a57-4e1b-ad61-33a397325869)
+![PruebaHourResultado](https://github.com/garza3390/Proyecto2SOA/assets/26424509/d3ad21e0-97a6-42d9-a106-52e28b47614f)
