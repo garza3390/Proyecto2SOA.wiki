@@ -14,16 +14,16 @@ Para esta, una oportunidad de optimización puede ser el desarrollo de un sistem
 
 # Otras oportunidades de optimización de costos.
 
-## Uso Eficiente de Recursos:
+### Uso Eficiente de Recursos:
 
 * Optimizar las Cloud Functions para que utilicen recursos de manera eficiente, como el tiempo de ejecución y la memoria asignada.
 * Implementar caché para reducir la necesidad de realizar consultas repetidas a servicios externos, como la recomendación de comida y la sugerencia de hora.
 
-## Monitoreo y Ajuste Continuo:
+### Monitoreo y Ajuste Continuo:
 
 * Monitorear de cerca el uso de recursos y los costos asociados utilizando herramientas como Stackdriver.
 * Ajustar la configuración de recursos según sea necesario para optimizar el rendimiento y reducir los costos.
 
-## Uso de Instancias Preemptibles:
+### Uso de Instancias Interruptibles:
 
-* Si es posible, utilizar instancias preemptibles para cargas de trabajo no críticas, como procesamiento de lotes, para aprovechar los descuentos significativos que ofrecen.
+* Si es posible, utilizar instancias interruptibles para cargas de trabajo no críticas, como procesamiento de lotes, para aprovechar los descuentos significativos que ofrecen.
