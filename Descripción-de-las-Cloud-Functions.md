@@ -38,14 +38,6 @@
 > Métodos:  get_available_hours(request): Carga y envía la base de datos
 
 
-### Feedback cloud function:
-
-> Nombre:
-
-> Descripción:
-
-> Métodos:
-
 ### Feelings Analysis Cloud Function
 
 > Nombre: [get_f](https://us-central1-frontend-cloud-function.cloudfunctions.net/get_f)
