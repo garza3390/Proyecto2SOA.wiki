@@ -19,7 +19,15 @@
 
 > Descripción: Envía los datos solicitados respecto a las recomendaciones del menú. Permite la comunicación del servicio cloud run hacia el storage bucket.
 
-> Métodos:
+> Métodos: rec_function1
+
+> Nombre: [reccomendation-function2](https://console.cloud.google.com/functions/details/us-central1/reccomendation-function2?env=gen1&project=frontend-cloud-function)
+
+> Descripción: Envía los datos solicitados respecto a las recomendaciones del menú. Permite la comunicación del servicio cloud run hacia el storage bucket.
+
+> Métodos: rec_function2
+
+
 
 ### Hour RecoMmendation cloud function:
 
