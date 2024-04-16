@@ -15,6 +15,9 @@ Otro aspecto importante a considerar es la integración con servicios externos, 
 
 Para esta, una oportunidad de optimización puede ser el desarrollo de un sistema de tokenización y análisis sintáctico personalizado. Este método, aunque puede requerir recursos significativos en términos de tiempo y experiencia en procesamiento de lenguaje natural, una vez desarrollado, el costo operativo puede ser menor en comparación con el uso del Google Cloud Natural Language API, especialmente para proyectos con grandes volúmenes de texto y la necesidad de un control más granular sobre el proceso de análisis de texto.
 
+![image](https://github.com/garza3390/Proyecto2SOA/assets/155667010/568f65b9-64ce-438d-9796-07a40204c953)
+
+
 # Otras oportunidades de optimización de costos.
 
 ### Uso Eficiente de Recursos:
