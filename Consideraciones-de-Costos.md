@@ -6,6 +6,9 @@ En primer lugar, el uso de Cloud Functions para el frontend y el backend, al men
 
 En este caso, una alternativa más económica podría ser el uso de un Storage Bucket para alojar los archivos estáticos del frontend y backend.  Los Storage Buckets en Google Cloud Platform generalmente son más económicos que las Cloud Functions en términos de almacenamiento y transferencia de datos, pues no incurre en costos de tiempo de ejecución ni costos adicionales por solicitudes HTTP. En cambio, almacena y entrega los archivos sin la necesidad de ejecutar código y solamente cobra por el espacio de almacenamiento requerido. Por lo tanto, al optar por esta opción se podría reducir significativamente la factura mensual asociada con el almacenamiento y la entrega de estos recursos al cliente.
 
+![image](https://github.com/garza3390/Proyecto2SOA/assets/155667010/3abfb994-bda4-4a06-86b5-8974a79f1a35)
+
+
 # Google Cloud Natural Language API:
 
 Otro aspecto importante a considerar es la integración con servicios externos, como Google Cloud Natural Language API. Esta API tiene sus propios costos asociados con el análisis de texto y el procesamiento del lenguaje natural. Además, estos costos variarán según la cantidad de texto analizado y la complejidad de las operaciones realizadas. De esta forma, se puede ver que los costos asociados con el Google Cloud Natural Language API pueden tener un impacto significativo en el presupuesto del proyecto, especialmente si se realiza un análisis extenso y frecuente del texto de los comentarios de los usuarios. 
